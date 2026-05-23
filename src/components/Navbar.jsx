@@ -25,7 +25,7 @@ const shouldCollapse = () => {
     landscape && w >= 1200 && w <= 1366 && h <= 1050;
 
   // Normal mobile/tablet threshold OR the special landscape sizes
-  return w <= 800 || specialExact || landscapeRange;
+  return w <= 1147 || specialExact || landscapeRange;
 };
 
 const Navbar = () => {
@@ -157,7 +157,11 @@ const Navbar = () => {
             </li>
 
             {/* Products */}
-            <li className={`dropdown ${dropdowns.products ? 'active' : ''}`}>
+            <li 
+              className={`dropdown ${dropdowns.products ? 'active' : ''}`}
+              onMouseEnter={() => !isMobile && setDropdowns({ products: true, ems: false })}
+              onMouseLeave={() => !isMobile && setDropdowns({ products: false, ems: false })}
+            >
               <div
                 role="button"
                 tabIndex={0}
@@ -208,7 +212,11 @@ const Navbar = () => {
             </li>
 
             {/* EMS */}
-            <li className={`dropdown ${dropdowns.ems ? 'active' : ''}`}>
+            <li 
+              className={`dropdown ${dropdowns.ems ? 'active' : ''}`}
+              onMouseEnter={() => !isMobile && setDropdowns({ products: false, ems: true })}
+              onMouseLeave={() => !isMobile && setDropdowns({ products: false, ems: false })}
+            >
               <div
                 role="button"
                 tabIndex={0}

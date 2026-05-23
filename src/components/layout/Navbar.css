@@ -89,6 +89,18 @@ body {
   transform-origin: top center;
 }
 
+.dropdown-menu2::before,
+.dropdown-menu3::before {
+  content: '';
+  position: absolute;
+  top: -20px;
+  left: 0;
+  right: 0;
+  height: 20px;
+  background: transparent;
+  z-index: -1;
+}
+
 /* Active state for desktop dropdowns */
 .dropdown.active .dropdown-menu2,
 .dropdown.active .dropdown-menu3 {
@@ -408,7 +420,6 @@ body {
 
   .nav-menu.active {
     display: flex;
-    margin-left: 550px;
   }
 
   .nav-menu a,
@@ -605,8 +616,8 @@ only screen and (width: 1280px) and (height: 800px) and (orientation: landscape)
 
   /* Collapsed Nav Menu (slides in/out) */
   .nav-menu {
-    position: relative;
-    top: 240px;
+    position: absolute;
+    top: 80px;
     /* just under navbar */
     right: 15px;
     /* tuck under hamburger */
@@ -1299,8 +1310,6 @@ only screen and (hover: none) and (pointer: coarse) and (-webkit-min-device-pixe
   .nav-menu.active {
     display: flex !important;
     flex-direction: column !important;
-    margin-left: 0 !important;
-    /* cancel previous offsets */
   }
 
   /* Ensure only mobile submenus are used in this mode */
@@ -1458,25 +1467,25 @@ only screen and (hover: none) and (pointer: coarse) and (-webkit-min-device-pixe
 }
 
 /* === When menu is active (cross animation) === */
-.burger input:checked~span:nth-of-type(1) {
+.burger.is-open span:nth-of-type(1) {
   transform: rotate(45deg);
   top: 0px;
   left: 4px;
 }
 
-.burger input:checked~span:nth-of-type(2) {
+.burger.is-open span:nth-of-type(2) {
   width: 0%;
   opacity: 0;
 }
 
-.burger input:checked~span:nth-of-type(3) {
+.burger.is-open span:nth-of-type(3) {
   transform: rotate(-45deg);
   top: 20px;
   left: 4px;
 }
 
 /* ✅ Show only on mobile and tablets */
-@media (max-width: 1300px) {
+@media (max-width: 1366px) {
   .burger {
     display: block;
     margin-left: auto;
@@ -1486,13 +1495,13 @@ only screen and (hover: none) and (pointer: coarse) and (-webkit-min-device-pixe
     display: none;
     /* Hide menu by default (closed) */
     position: absolute;
-    top: 70px;
-    /* Opens BELOW hamburger */
-    left: 700px;
-    width: 100%;
+    top: 80px;
+    /* Opens BELOW navbar */
+    right: 0;
+    width: 280px;
     flex-direction: column;
     background: #fff;
-    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    box-shadow: -2px 4px 10px rgba(0, 0, 0, 0.1);
     padding: 1rem 0;
     z-index: 999;
   }
@@ -2706,7 +2715,7 @@ html.nav-collapsed .tooltip::after,
    Fix for mid/large tablet & desktop around 1000-1300px
    Prevent nav items & dropdown contents from becoming a single line
    ------------------------- */
-@media (min-width: 1000px) and (max-width: 1300px) {
+@media (min-width: 1000px) and (max-width: 1366px) {
 
   /* Let top-level nav wrap instead of overflowing horizontally */
   .nav-menu,
@@ -2774,8 +2783,10 @@ html.nav-collapsed .tooltip::after,
   }
 
   /* Ensure mobile inline-submenus don't accidentally show as full width panels here */
-  .mobile-submenu {
-    display: none !important;
+  .mobile-submenu.active {
+    display: block !important;
+    max-height: 500px !important;
+    overflow: visible !important;
   }
 
   /* If the logo or action buttons push too much, reduce gap slightly */
@@ -2786,14 +2797,14 @@ html.nav-collapsed .tooltip::after,
 
   /* Keep hamburger hidden in this range (desktop layout) unless you intentionally force collapses */
   .hamburger {
-    display: none !important;
+    display: block !important;
   }
 }
 
 /* Extra safety: whenever nav is collapsed (html.nav-collapsed) ensure the nav panel
    becomes a vertical column and doesn't try to render inline items */
-@media (min-width: 1000px) and (max-width: 1300px) {
-  html.nav-collapsed .nav-menu {
+@media (min-width: 1000px) and (max-width: 1366px) {
+  html.nav-collapsed .nav-menu.active {
     display: flex !important;
     flex-direction: column !important;
     gap: 8px !important;

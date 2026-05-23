@@ -1,4 +1,4 @@
-import media_OP100P8G_removebg_preview_webp from '../../../../assets/img2/img/OP100P8G-removebg-preview.webp';
+import media_OP100P16G_removebg_preview_webp from '../../../../assets/img2/img/OP100P16G-removebg-preview.webp';
 import media_Gepon_8G_webp from '../../../../assets/img2/img/Gepon 8G.webp';
 import media_gpon4_webp from '../../../../assets/img2/img/gpon4.webp';
 import media_op1_webp from '../../../../assets/img2/img/op1.webp';
@@ -7,7 +7,7 @@ import media_AE1001_webp from '../../../../assets/img2/img/AE1001.webp';
 import media_ae210_webp from '../../../../assets/img2/img/ae210.webp';
 import media_vfl_webp from '../../../../assets/img2/img/vfl.webp';
 import media_OP100P4_webp from '../../../../assets/img2/img/OP100P4.webp';
-import media_OP100P8G_removebg_preview_pdf from '../../../../assets/img2/img/media/images/OP100P8G-removebg-preview.png';
+import media_OP100P16G_pdf from '../../../../assets/img2/img/OP100P16G.pdf';
 // import React from 'react';
 // import './Optronixponproduct.css';
 // import '../../../../pages/page.css';
@@ -349,7 +349,7 @@ import ProductLeadModal from '../../../../components/common/ProductLeadModal';
 const Optronixponproductone = () => {
   const [enquireOpen, setEnquireOpen] = useState(false);
   const [activeTab, setActiveTab] = useState('overview');
-  const [productImage] = useState(media_OP100P8G_removebg_preview_webp);
+  const [productImage] = useState(media_OP100P16G_removebg_preview_webp);
 
   // Lightbox state
   const [lightboxOpen, setLightboxOpen] = useState(false);
@@ -468,7 +468,7 @@ const Optronixponproductone = () => {
                 <button className="btn btn-primary" onClick={() => setEnquireOpen(true)}>
                   Enquire Now
                 </button>
-                <button className="btn btn-outline" onClick={() => window.open(media_OP100P8G_removebg_preview_pdf, "_blank")}>
+                <button className="btn btn-outline" onClick={() => window.open(media_OP100P16G_pdf, "_blank")}>
                   Download Catalog
                 </button>
               </div>

@@ -6,7 +6,7 @@ import media_AE1001_webp from '../../../../assets/img2/img/AE1001.webp';
 import media_ae210_webp from '../../../../assets/img2/img/ae210.webp';
 import media_vfl_webp from '../../../../assets/img2/img/vfl.webp';
 import media_OP100P4_webp from '../../../../assets/img2/img/OP100P4.webp';
-import media_OP100P4_pdf from '../../../../assets/img2/img/OP100P4.pdf';
+import media_OP100P4G_pdf from '../../../../assets/img2/img/OP-100P4G.pdf';
 // import React from 'react';
 // import './Optronixponproduct.css';
 // import '../../../../pages/page.css';
@@ -472,7 +472,7 @@ const Optronixponproductthree = () => {
                 <button className="btn btn-primary" onClick={() => setEnquireOpen(true)}>
                   Enquire Now
                 </button>
-                <button className="btn btn-outline" onClick={() => window.open(media_OP100P4_pdf, "_blank")}>
+                <button className="btn btn-outline" onClick={() => window.open(media_OP100P4G_pdf, "_blank")}>
                   Download Catalog
                 </button>
               </div>
@@ -749,7 +749,7 @@ const Optronixponproductthree = () => {
           </div>
         </div>
       )}
-    
+
       <ProductLeadModal
         isOpen={enquireOpen}
         onClose={() => setEnquireOpen(false)}

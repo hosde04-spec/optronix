@@ -1464,25 +1464,25 @@ only screen and (hover: none) and (pointer: coarse) and (-webkit-min-device-pixe
 }
 
 /* === When menu is active (cross animation) === */
-.burger input:checked~span:nth-of-type(1) {
+.burger.is-open span:nth-of-type(1) {
   transform: rotate(45deg);
   top: 0px;
   left: 4px;
 }
 
-.burger input:checked~span:nth-of-type(2) {
+.burger.is-open span:nth-of-type(2) {
   width: 0%;
   opacity: 0;
 }
 
-.burger input:checked~span:nth-of-type(3) {
+.burger.is-open span:nth-of-type(3) {
   transform: rotate(-45deg);
   top: 20px;
   left: 4px;
 }
 
 /* ✅ Show only on mobile and tablets */
-@media (max-width: 1300px) {
+@media (max-width: 1366px) {
   .burger {
     display: block;
     margin-left: auto;
@@ -1492,13 +1492,13 @@ only screen and (hover: none) and (pointer: coarse) and (-webkit-min-device-pixe
     display: none;
     /* Hide menu by default (closed) */
     position: absolute;
-    top: 70px;
-    /* Opens BELOW hamburger */
-    left: 700px;
-    width: 100%;
+    top: 80px;
+    /* Opens BELOW navbar */
+    right: 0;
+    width: 280px;
     flex-direction: column;
     background: #fff;
-    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    box-shadow: -2px 4px 10px rgba(0, 0, 0, 0.1);
     padding: 1rem 0;
     z-index: 999;
   }
@@ -1507,6 +1507,7 @@ only screen and (hover: none) and (pointer: coarse) and (-webkit-min-device-pixe
   .nav-menu.active {
     display: flex;
     animation: dropdownFade 0.3s ease-in-out;
+    right: 0;
   }
 }
 
@@ -2780,8 +2781,10 @@ html.nav-collapsed .tooltip::after,
   }
 
   /* Ensure mobile inline-submenus don't accidentally show as full width panels here */
-  .mobile-submenu {
-    display: none !important;
+  .mobile-submenu.active {
+    display: block !important;
+    max-height: 500px !important;
+    overflow: visible !important;
   }
 
   /* If the logo or action buttons push too much, reduce gap slightly */

@@ -19,6 +19,9 @@ import media_OP801_webp from '../../../../assets/img2/img/OP801.webp';
 import media_op801gw_pdf from '../../../../assets/img2/img/op801gw.pdf';
 import media_OP_101Xp_webp from '../../../../assets/img2/img/OP-101Xp.webp';
 import media_op101x_pdf from '../../../../assets/img2/img/op101x.pdf';
+import media_OP821GWV_D_Datasheet_pdf from '../../../../assets/img2/img/OP821GWV-D Datasheet.pdf';
+import media_wifi8_removebg_preview_webp from '../../../../assets/img2/img/wifi8-removebg-preview.webp';
+import media_op841gwvd_pdf from '../../../../assets/img2/img/op841gwvd.pdf';
 import media_Optronix_PON_webp from '../../../../assets/img2/img/Optronix PON.webp';
 import React, { useState, useEffect } from 'react';
 import { Link } from 'react-router-dom';
@@ -78,7 +81,13 @@ const productData = {
       description: "GPON SFP +9dBm",
 
     },
-
+    {
+      image: media_wifi8_removebg_preview_webp,
+      title: "OP-841GWV-DGB",
+      description: "Dual Band ONU",
+      readMoreLink: "/optronix-pon/OP841GWVDGB",
+      catalogLink: media_op841gwvd_pdf
+    },
 
     {
       image: media_fem_router_01_webp,
@@ -89,10 +98,10 @@ const productData = {
     },
     {
       image: media_OP821GWV_D_webp,
-      title: "OP821GW-D",
+      title: "OP821GWV-D",
       description: "Dual Band ONU",
       readMoreLink: "/optronix-pon/OP821GWVD",
-      catalogLink: media_OP821GWV_D_with_FEM_pdf
+      catalogLink: media_OP821GWV_D_Datasheet_pdf
     },
     {
       image: media_Op821GWV_webp,
@@ -136,7 +145,7 @@ const productData = {
       title: "OP-100P4G",
       description: "GPON 4 PORT OLT",
       readMoreLink: "/optronix-pon/OP100P4G",
-      catalogLink: media_OP100P4_pdf
+      catalogLink: media_OP_100P4G_pdf
     }
   ],
   3: [
@@ -171,7 +180,13 @@ const productData = {
   ],
   5: [
 
-
+    {
+      image: media_wifi8_removebg_preview_webp,
+      title: "OP-841GWV-DGB",
+      description: "Dual Band ONU",
+      readMoreLink: "/optronix-pon/OP841GWVDGB",
+      catalogLink: media_op841gwvd_pdf
+    },
     {
       image: media_fem_router_01_webp,
       title: "OP821GWV-D FEM",
@@ -181,10 +196,10 @@ const productData = {
     },
     {
       image: media_OP821GWV_D_webp,
-      title: "OP821GW-D",
+      title: "OP821GWV-D",
       description: "Dual Band ONU",
       readMoreLink: "/optronix-pon/OP821GWVD",
-      catalogLink: media_OP821GWV_D_with_FEM_pdf
+      catalogLink: media_OP821GWV_D_Datasheet_pdf
     },
     {
       image: media_Op821GWV_webp,

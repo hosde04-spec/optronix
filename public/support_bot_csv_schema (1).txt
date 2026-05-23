@@ -1,0 +1,17 @@
+Support bot CSV schema
+
+knowledge_id: Stable row key generated from brand, model and issue group.
+brand: Sumitomo or Deviser.
+model: Normalized model name from the service records.
+priority_for_model: Issue priority within that model, sorted by service-record frequency.
+model_aliases_found: Original model labels merged into the normalized model.
+issue_group: Generalized service issue category.
+bot_problem_option: Customer-facing problem label the bot can show after model selection.
+symptom_keywords: Keywords/synonyms for matching free-text user complaints.
+probable_cause: General cause inferred from service records and category logic.
+recommended_solution: General troubleshooting/repair action.
+suggested_part_replacement: Frequent parts changed in source records, with occurrence counts in parentheses.
+service_action_type: Broad action type: service, cleaning/calibration, software update, or part replacement.
+source_count: Number of source service records grouped into the row.
+confidence: High >=10 records, Medium 3-9 records, Low 1-2 records.
+source_issue_examples/source_rectification_examples: Representative raw examples retained for review/training.

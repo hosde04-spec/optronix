@@ -338,7 +338,7 @@ import { Link } from 'react-router-dom';
 const Optronixponproductfive = () => {
   const [activeTab, setActiveTab] = useState('overview');
   const [enquireOpen, setEnquireOpen] = useState(false);
-  const [productImage] = useState(media_gpon4_webp);
+  const [productImage] = useState(media_OP100P4_webp);
   // Lightbox state
   const [lightboxOpen, setLightboxOpen] = useState(false);
   const [lightboxSrc, setLightboxSrc] = useState(null);
@@ -721,7 +721,7 @@ const Optronixponproductfive = () => {
           </div>
         </div>
       )}
-    
+
       <ProductLeadModal
         isOpen={enquireOpen}
         onClose={() => setEnquireOpen(false)}

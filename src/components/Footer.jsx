@@ -505,7 +505,7 @@ const Footer = () => {
                 <Link to="/surface-mounting" onClick={() => window.scrollTo({ top: 0, behavior: "auto" })}>Manufacturings</Link>
               </li>
               <li>
-                <Link to="/about" onClick={() => window.scrollTo({ top: 0, behavior: "auto" })}>Publications</Link>
+                <a href="https://candid.optronix.in/" target="_blank" rel="noopener noreferrer">Blogs</a>
               </li>
               <li>
                 <Link to="/contact" onClick={() => window.scrollTo({ top: 0, behavior: "auto" })}>Contact Us</Link>

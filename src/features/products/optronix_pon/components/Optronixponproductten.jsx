@@ -8,7 +8,7 @@ import media_OP821GWV_D_removebg_preview_webp from '../../../../assets/img2/img/
 import media_op821GwV_Dp_webp from '../../../../assets/img2/img/op821GwV-Dp.webp';
 import media_Op821GWV_webp from '../../../../assets/img2/img/Op821GWV.webp';
 import media_OP821GW_webp from '../../../../assets/img2/img/OP821GW.webp';
-import media_op821gwv_pdf from '../../../../assets/img2/img/op821gwv.pdf';
+import media_OP821GWV_D_Datasheet_pdf from '../../../../assets/img2/img/OP821GWV-D Datasheet.pdf';
 // import React from 'react';
 // import './Optronixponproduct.css';
 // import '../../../../pages/page.css';
@@ -376,7 +376,7 @@ const Optronixponproductten = () => {
           <Link to="/optronix-pon" style={{ color: "#333", textDecoration: "none" }}>Products</Link>
 
           <span className="sep">/</span>
-          <span className="current">OPTRONIX OP-821GW-D</span>
+          <span className="current">OP-821GWV-D</span>
         </nav>
       </div>
 
@@ -391,7 +391,7 @@ const Optronixponproductten = () => {
 
 
 
-              <h1 className="hero-title">OP-821GW-D</h1>
+              <h1 className="hero-title">OP-821GWV-D</h1>
               <p className="hero-desc">
                 The OP821GW-D is a 2GE+1POTS+WiFi5 XPON HGU ONT (Home Gateway Unit Optical Network Terminal). It is a broadband access device specifically designed to meet the needs of fixed network operators for FTTH (Fiber to the Home) and comprehensive triple-play services.
               </p>
@@ -402,7 +402,7 @@ const Optronixponproductten = () => {
                 <button className="btn btn-primary" onClick={() => setEnquireOpen(true)}>
                   Enquire Now
                 </button>
-                <button className="btn btn-outline" onClick={() => window.open(media_op821gwv_pdf, "_blank")}>
+                <button className="btn btn-outline" onClick={() => window.open(media_OP821GWV_D_Datasheet_pdf, "_blank")}>
                   Download Catalog
                 </button>
               </div>
@@ -654,7 +654,7 @@ const Optronixponproductten = () => {
       <ProductLeadModal
         isOpen={enquireOpen}
         onClose={() => setEnquireOpen(false)}
-        pageName="OP-821GW-D"
+        pageName="OP-821GWV-D"
       /></div>
   );
 };

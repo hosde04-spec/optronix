@@ -3,7 +3,7 @@ import media_op821GwV_Dp_webp from '../../../../assets/img2/img/op821GwV-Dp.webp
 import media_Op821GWV_webp from '../../../../assets/img2/img/Op821GWV.webp';
 import media_OP821GW_webp from '../../../../assets/img2/img/OP821GW.webp';
 import media_OP100P4_webp from '../../../../assets/img2/img/OP100P4.webp';
-import media_op821gwvd_pdf from '../../../../assets/img2/img/op821gwvd.pdf';
+import media_OP821GWV_D_with_FEM_pdf from '../../../../assets/img2/img/OP821GWV-D with FEM.pdf';
 // import React from 'react';
 // import './Optronixponproduct.css';
 // import '../../../../pages/page.css';
@@ -396,7 +396,7 @@ const Optronixponproductnine = () => {
                 <button className="btn btn-primary" onClick={() => setEnquireOpen(true)}>
                   Enquire Now
                 </button>
-                <button className="btn btn-outline" onClick={() => window.open(media_op821gwvd_pdf, "_blank")}>
+                <button className="btn btn-outline" onClick={() => window.open(media_OP821GWV_D_with_FEM_pdf, "_blank")}>
                   Download Catalog
                 </button>
               </div>

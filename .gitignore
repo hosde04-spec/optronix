@@ -47,3 +47,7 @@ node_modules
 *.mp4
 *.mov
 *.MOV
+
+# production build
+/dist
+

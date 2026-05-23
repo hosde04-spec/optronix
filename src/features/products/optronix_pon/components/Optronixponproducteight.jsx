@@ -39,11 +39,11 @@ const Optronixponproducteight = () => {
     setLightboxSrc(null);
   };
   useEffect(() => {
-    document.title = 'Deviser LS310 Optical Light Source | Fiber Optic FTTx Tester';
+    document.title = 'Optronix OP841GWV-DGB XPON ONT: 4GE+1POTS, WiFi5 Dual Band';
 
     // Update or create meta description
     let metaDescription = document.querySelector('meta[name="description"]');
-    const description = 'The Optronix Deviser LS310 Series provides stable, high-precision multi-wavelength laser output for FTTx/PON testing. Features auto-ID pairing with Deviser OPMs and 40+ hours battery life.';
+    const description = 'Buy Optronix OP841GWV-DGB, a high-performance 4GE+1POTS WiFi5 Dual Band XPON ONT. Features EPON/GPON auto-detection, advanced QoS, and plug-and-play installation.';
 
     if (metaDescription) {
       metaDescription.setAttribute('content', description);
@@ -56,7 +56,7 @@ const Optronixponproducteight = () => {
 
     // Cleanup function to reset title when component unmounts
     return () => {
-      document.title = 'Deviser LS310 Optical Light Source | Fiber Optic FTTx Tester';
+      document.title = 'Optronix OP841GWV-DGB XPON ONT: 4GE+1POTS, WiFi5 Dual Band';
     };
   }, []);
   // Close on ESC
@@ -93,7 +93,7 @@ const Optronixponproducteight = () => {
           <Link to="/optronix-pon" style={{ color: "#333", textDecoration: "none" }}>Products</Link>
 
           <span className="sep">/</span>
-          <span className="current">OPTRONIX OP-841GWV-DG</span>
+          <span className="current">OPTRONIX OP-841GWV-DGB</span>
         </nav>
       </div>
 

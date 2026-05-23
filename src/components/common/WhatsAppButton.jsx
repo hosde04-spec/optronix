@@ -22,7 +22,7 @@ const WhatsAppButton = () => {
             style={{ 
                 position: 'fixed', 
                 bottom: '28px', 
-                right: '28px', 
+                left: '28px', 
                 zIndex: 999999, 
                 backgroundColor: '#25D366',
                 display: 'flex',

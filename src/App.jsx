@@ -1,5 +1,24 @@
-import React, { Suspense } from 'react';
-import { BrowserRouter as Router, Routes, Route } from 'react-router-dom';
+import React, { Suspense, useEffect } from 'react';
+import { BrowserRouter as Router, Routes, Route, useLocation } from 'react-router-dom';
+import ReactGA from 'react-ga4';
+
+// Initialize Google Analytics 4
+ReactGA.initialize("G-QWYYQK1P9F");
+
+// Analytics tracker component to capture pageviews on route changes
+function AnalyticsTracker() {
+  const location = useLocation();
+
+  useEffect(() => {
+    ReactGA.send({
+      hitType: "pageview",
+      page: location.pathname + location.search,
+    });
+  }, [location]);
+
+  return null;
+}
+
 import Header from './components/layout/Header/Header';
 import Navbar from './components/layout/Navbar';
 import Footer from './components/layout/Footer';
@@ -102,6 +121,7 @@ const DistributorPage = React.lazy(() => import('./pages/DistributorPage/Distrib
 function App() {
   return (
     <Router>
+      <AnalyticsTracker />
       <WhatsAppButton />
       <ScrollToTop />
       <Header />
@@ -162,7 +182,7 @@ function App() {
             <Route path="/optronix-fiber/optronix-gold" element={<Optronixfiberproductfour />} />
             <Route path="/optronix-fiber/optronix-platinum" element={<Optronixfiberproductfive />} />
 
-{/* 
+            {/* 
             <Route path="/optronixfiberproductseven" element={<Optronixfiberproductseven />} />
             <Route path="/optronixfiberproducteight" element={<Optronixfiberproducteight />} />
             <Route path="/optronixfiberproductnine" element={<Optronixfiberproductnine />} />

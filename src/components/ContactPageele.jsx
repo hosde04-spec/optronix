@@ -153,7 +153,7 @@ const ContactPageele = () => {
               <li><Link to="/about">About Us</Link></li>
               <li><Link to="/">Products</Link></li>
               <li><Link to="/">Manufacturings</Link></li>
-              <li><Link to="/publication">Publications</Link></li>
+              <li><a href="https://candid.optronix.in/" target="_blank" rel="noopener noreferrer">Blogs</a></li>
               <li><Link to="/contact">Contact Us</Link></li>
             </ul>
           </div>

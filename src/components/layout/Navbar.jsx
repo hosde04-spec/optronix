@@ -27,7 +27,7 @@ const shouldCollapse = () => {
     landscape && w >= 1200 && w <= 1366 && h <= 1050;
 
   // Normal mobile/tablet threshold OR the special landscape sizes
-  return w <= 800 || specialExact || landscapeRange;
+  return w <= 1147 || specialExact || landscapeRange;
 };
 
 const Navbar = () => {
@@ -43,6 +43,7 @@ const Navbar = () => {
   const [activeIndex, setActiveIndex] = useState(-1);
   const searchInputRef = useRef(null);
   const searchWrapperRef = useRef(null);
+  const hoverTimeoutRef = useRef(null);
 
   const location = useLocation();
   const navigate = useNavigate();
@@ -69,6 +70,22 @@ const Navbar = () => {
       products: section === 'products' ? !prev.products : false,
       ems: section === 'ems' ? !prev.ems : false,
     }));
+  };
+
+  const handleMouseEnter = (section) => {
+    if (isMobile) return;
+    if (hoverTimeoutRef.current) clearTimeout(hoverTimeoutRef.current);
+    setDropdowns({
+      products: section === 'products',
+      ems: section === 'ems',
+    });
+  };
+
+  const handleMouseLeave = () => {
+    if (isMobile) return;
+    hoverTimeoutRef.current = setTimeout(() => {
+      setDropdowns({ products: false, ems: false });
+    }, 150);
   };
 
   // Close menu when clicking/touching outside
@@ -243,7 +260,11 @@ const Navbar = () => {
             </li>
 
             {/* Products */}
-            <li className={`dropdown ${dropdowns.products ? 'active' : ''}`}>
+            <li 
+              className={`dropdown ${dropdowns.products ? 'active' : ''}`}
+              onMouseEnter={() => handleMouseEnter('products')}
+              onMouseLeave={handleMouseLeave}
+            >
               <div
                 role="button"
                 tabIndex={0}
@@ -294,7 +315,11 @@ const Navbar = () => {
             </li>
 
             {/* EMS */}
-            <li className={`dropdown ${dropdowns.ems ? 'active' : ''}`}>
+            <li 
+              className={`dropdown ${dropdowns.ems ? 'active' : ''}`}
+              onMouseEnter={() => handleMouseEnter('ems')}
+              onMouseLeave={handleMouseLeave}
+            >
               <div
                 role="button"
                 tabIndex={0}

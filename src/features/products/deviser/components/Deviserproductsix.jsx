@@ -1,5 +1,5 @@
 import media_ep310_webp from '../../../../assets/img2/img/ep310.webp';
-import media_ae200_pdf from '../../../../assets/img2/img/media/docs/ae200.pdf';
+import media_ep300_pdf from '../../../../assets/img2/img/ep300.pdf';
 import media_AE1001_webp from '../../../../assets/img2/img/AE1001.webp';
 import media_ae210_webp from '../../../../assets/img2/img/ae210.webp';
 import media_vfl_webp from '../../../../assets/img2/img/vfl.webp';
@@ -126,7 +126,7 @@ import media_vfl_webp from '../../../../assets/img2/img/vfl.webp';
 //         </button>
 //         <button
 //           className="btn-pill btn-outline"
-//           onClick={() => window.open(media_ae200_pdf, "_blank")}
+//           onClick={() => window.open(media_ep300_pdf, "_blank")}
 //         >
 //           Download Catalog
 //         </button>
@@ -437,7 +437,7 @@ const Deviserproductsix = () => {
                 <button className="btn btn-primary" onClick={() => setEnquireOpen(true)}>
                   Enquire Now
                 </button>
-                <button className="btn btn-outline" onClick={() => window.open(media_ae200_pdf, "_blank")}>
+                <button className="btn btn-outline" onClick={() => window.open(media_ep300_pdf, "_blank")}>
                   Download Catalog
                 </button>
               </div>

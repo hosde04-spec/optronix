@@ -7,7 +7,7 @@ import media_ae3100dpone_pdf from '../../../../assets/img2/img/media/docs/ae3100
 import media_ae210_webp from '../../../../assets/img2/img/ae210.webp';
 import media_ae200_pdf from '../../../../assets/img2/img/media/docs/ae200.pdf';
 import media_ep310_webp from '../../../../assets/img2/img/ep310.webp';
-import media_ep300_pdf from '../../../../assets/img2/img/media/docs/ep300.pdf';
+import media_ep300_pdf from '../../../../assets/img2/img/ep300.pdf';
 import media_ls310_webp from '../../../../assets/img2/img/ls310.webp';
 import media_ls300_pdf from '../../../../assets/img2/img/media/docs/ls300.pdf';
 import media_ep710_webp from '../../../../assets/img2/img/ep710.webp';
@@ -250,8 +250,8 @@ const Deviserproduct = () => {
               <p className="card-description">{product.description}</p>
 
               {/* Enquire Now row */}
-              <button 
-                className="card-btn-main" 
+              <button
+                className="card-btn-main"
                 onClick={(e) => {
                   e.stopPropagation();
                   setEnquireModal(product.title);
@@ -267,7 +267,8 @@ const Deviserproduct = () => {
                     <span>Read More</span>
                   </Link>
                 )}
-                {/* Catalog download left commented intentionally */}
+
+
               </div>
             </div>
           ))}

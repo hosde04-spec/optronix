@@ -1,4 +1,3 @@
-import media_Republic1_webp from '../assets/img2/img/Republic1.webp';
 import media_Republic2_webp from '../assets/img2/img/Republic2.webp';
 import media_Republic3_webp from '../assets/img2/img/Republic3.webp';
 import media_Republic4_webp from '../assets/img2/img/Republic4.webp';
@@ -27,7 +26,7 @@ const EventCarousel = () => {
   const eventData = [
     {
       id: 100,
-      images: [media_Republic1_webp, media_Republic2_webp, media_Republic3_webp, media_Republic4_webp, media_Republic5_webp, media_Republic6_webp],
+      images: [media_Republic3_webp, media_Republic4_webp, media_Republic5_webp, media_Republic6_webp, media_Republic2_webp],
       title: 'Republic Day Ceremony | Kotdwar Plant',
       subtitle: 'A proud moment captured – The Candid Optronix Family!',
       description:
